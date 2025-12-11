@@ -1,0 +1,63 @@
+# Core ML and Data Science
+torch>=1.12.0
+torchvision>=0.13.0
+numpy>=1.21.0
+pandas>=1.4.0
+scikit-learn>=1.1.0
+scipy>=1.8.0
+
+# Spectral Analysis
+spectral>=0.22.0
+
+# Ensemble Models
+xgboost>=1.6.0
+lightgbm>=3.3.0
+
+# Deep Learning Utilities
+captum>=0.5.0
+torchmetrics>=0.9.0
+
+# Explainability
+shap>=0.41.0
+lime>=0.2.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.8.0
+
+# API and Deployment
+fastapi>=0.78.0
+uvicorn>=0.18.0
+pydantic>=1.9.0
+python-multipart>=0.0.5
+
+# Hyperparameter Optimization
+optuna>=3.0.0
+hyperopt>=0.2.7
+
+# Data Processing
+joblib>=1.1.0
+h5py>=3.7.0
+tqdm>=4.64.0
+
+# System Monitoring
+psutil>=5.9.0
+memory-profiler>=0.60.0
+
+# Testing and Quality
+pytest>=7.1.0
+pytest-cov>=3.0.0
+black>=22.0.0
+flake8>=4.0.0
+
+# Jupyter and Development
+jupyter>=1.0.0
+ipywidgets>=7.7.0
+notebook>=6.4.0
+
+# Optional: GPU acceleration
+# cupy-cuda11x>=10.6.0  # Uncomment for CUDA 11.x support
+# cudf>=22.06.0         # Uncomment for GPU DataFrame operations~
+
+

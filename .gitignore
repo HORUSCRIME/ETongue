@@ -1,0 +1,264 @@
+# E-Tongue ML System - Git Ignore File
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+myenv/
+etongue_env/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyTorch Models & Checkpoints
+*.pth
+*.pt
+*.ckpt
+best_model.pth
+best_cnn_model.pth
+best_transformer_model.pth
+ensemble_model.pkl
+preprocessor.pkl
+
+# Training Outputs
+outputs/
+logs/
+runs/
+checkpoints/
+models/*.pth
+models/*.pkl
+*.log
+
+# Data Files
+data/*.csv
+data/*.npy
+data/*.npz
+data/*.h5
+data/*.hdf5
+data/sample_spectral_data.csv
+data/raw/
+data/processed/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Scientific Computing
+*.mat
+*.h5
+*.hdf5
+
+# Plots & Visualizations
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+training_history.png
+confusion_matrices.png
+roc_curves.png
+calibration_curves.png
+explainability_plots/
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Package Managers
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Profiling
+*.prof
+profile.stats
+
+# MLflow
+mlruns/
+
+# Weights & Biases
+wandb/
+
+# TensorBoard
+tensorboard_logs/
+
+# Optuna
+optuna.db
+
+# Backup Files
+*.bak
+*.backup
+
+# Large Files (>100MB)
+*.zip
+*.tar.gz
+*.rar
+
+# Specific to E-Tongue Project
+explainability_results.pkl
+evaluation_report.json
+training_history.json
+drift_detection_results/
+monitoring_data/
+
+# Spectral Data (can be large)
+*.spc
+*.spa
+*.spg
+*.dx
+
+# Configuration Files (if containing sensitive info)
+config/secrets.yaml
+config/production.yaml
+
+# Test Coverage
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Documentation Build
+docs/_build/
+docs/build/
+site/
+
+# Compiled Extensions
+*.dll
+*.dylib
+
+# Distribution / Packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit Test / Coverage Reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Scrapy
+.scrapy
+
+# Sphinx Documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mkdocs
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Cython
+cython_debug/
